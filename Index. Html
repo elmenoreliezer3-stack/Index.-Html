@@ -1,0 +1,23 @@
+html
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Para mi amor</title>
+  <style>
+    body { 
+      background: pink; 
+      text-align: center; 
+      font-family: Arial, sans-serif; 
+    }
+    h1 { color: red; }
+    p { font-size: 20px; }
+  </style>
+</head>
+<body>
+  <h1>¿Quieres ser mi San Valentín? 💕</h1>
+  <p>Te amo, feliz aniversario.</p>
+  <img src="tu-foto.jpg" alt="Nosotros" width="300">
+</body>
+</html>
+`
